@@ -25,7 +25,7 @@ if place_meeting(x,y,objpar_foodidk){ //carrying the ingredient and placing it
 }
 
 if global.handshake == 1 {
-		
+	audio_play_sound(snd_grab,1,0)
 	shake = 2
 	}
 
