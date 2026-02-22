@@ -1,4 +1,4 @@
-show_debug_message(global.grabbed)
+// show_debug_message(global.grabbed)
 x = mouse_x
 
 y = mouse_y
