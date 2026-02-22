@@ -9,7 +9,10 @@
     "name":"food",
     "path":"folders/Objects/food.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"objpar_foodidk",
+    "path":"objects/objpar_foodidk/objpar_foodidk.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,

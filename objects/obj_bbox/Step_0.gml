@@ -1,6 +1,6 @@
 
-show_debug_message(shake)
-//shaking
+
+
 #region shake
 if (place_meeting(x,y,obj_hand)){ // use PLACE not POSITION for the box not crosshair in sprite editor
 	hover=1
@@ -13,7 +13,8 @@ if (place_meeting(x,y,obj_hand)){ // use PLACE not POSITION for the box not cros
 
 	
 	if hover == 1 {
-	shake = 20
+		
+	shake = 1
 	}
 
 	if (shake >= 0){
@@ -24,7 +25,38 @@ if (place_meeting(x,y,obj_hand)){ // use PLACE not POSITION for the box not cros
 
 #region click
 // i want to click, change cursor img, random ingredient come out
+var _foodselect = 0
 
+if (hover == 1) && (mouse_check_button_pressed(mb_left)) && (global.hold =1) && global.grabbed = false{
+	_foodselect = irandom_range(1,11){
+	 if (_foodselect >=1 && _foodselect < 6) { 
+	instance_create_layer(x,y,"Instances",obj_egg)
+	}
+	 if (_foodselect >=6 && _foodselect < 11) {
+	instance_create_layer(x,y,"Instances",obj_pickle)
+	}
+	 if (_foodselect == 11) {
+	instance_create_layer(x,y,"Instances",obj_glob)
+	audio_play_sound(snd_glob,1,0)
+	}
+	global.handshake = 1 //hand hovering
+	}
+}
+else {
+	global.handshake = 0
+	global.hold = 0 // hand pointer
+	}
+if (hover == 1) && (!mouse_check_button(mb_left)){
+	global.hold = 1
+}
+else if  (hover == 1) && (mouse_check_button(mb_left)){
+	global.hold = 2 // hand grabbing
+}
+
+if global.grabbed == true {
+	global.hold = 2
+	// was i doing something here?
+}
 
 
 
