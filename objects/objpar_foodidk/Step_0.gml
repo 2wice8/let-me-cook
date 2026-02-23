@@ -19,5 +19,7 @@ if global.placeIng == true {
 	 instance_destroy(self.id)
 }
 
+
+
 show_debug_message("this is ingLayer ")
 show_debug_message(global.ingLayer)

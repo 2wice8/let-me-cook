@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"objpar_Big",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"objpar_Big",
   "overriddenProperties":[],
@@ -26,7 +28,11 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"image_xscale","filters":[],"listItems":[],"multiselect":false,"name":"image_xscale","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"3.5","varType":0,},
     {"$GMObjectProperty":"v2","%Name":"image_yscale","filters":[],"listItems":[],"multiselect":false,"name":"image_yscale","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"3.5","varType":0,},
-    {"$GMObjectProperty":"v2","%Name":"image_angle","filters":[],"listItems":[],"multiselect":false,"name":"image_angle","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"image_angle","filters":[],"listItems":[],"multiselect":false,"name":"image_angle","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"irandom_range(0,360)","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"depth","filters":[],"listItems":[],"multiselect":false,"name":"depth","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"global.ingLayer","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"sound_top","filters":[],"listItems":[],"multiselect":false,"name":"sound_top","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"[snd_top1, snd_top2, snd_top3]","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"rnd_numb","filters":[],"listItems":[],"multiselect":false,"name":"rnd_numb","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"irandom_range(0,2)","varType":0,},
+    {"$GMObjectProperty":"v2","%Name":"soundplay","filters":[],"listItems":[],"multiselect":false,"name":"soundplay","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"true","varType":3,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",

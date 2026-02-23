@@ -4,6 +4,6 @@ show sammich
 
 any variation
 
-order on height - howww
+order on height - howww - done in variable definitions on parent
 
 side view result new sprites
