@@ -9,3 +9,13 @@ if soundplay == true {
 	soundplay = false
 	audio_play_sound(sound_top[rnd_numb],1,0)
 }
+
+
+if obj_button.new_bread == 1{ // up off of screen
+	y -= global.mySpeed
+}
+
+
+if place_meeting(x,y,obj_bin){
+	instance_destroy(self.id)
+}

@@ -7,3 +7,13 @@ any variation
 order on height - howww - done in variable definitions on parent
 
 side view result new sprites
+
+------------
+
+top sidebread lands on top + topview
+
+topview accelerates up off screen
+
+mouth sprite obj eats sideview top to bottom - adding score each bite
+
+new bottom sidebread + topview

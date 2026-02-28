@@ -20,6 +20,6 @@ if global.placeIng == true {
 }
 
 
-
+/*
 show_debug_message("this is ingLayer ")
 show_debug_message(global.ingLayer)
