@@ -10,7 +10,7 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.9142857,
+  "duration":0.8757143,
   "exportDir":"",
   "name":"snd_bite2",
   "parent":{

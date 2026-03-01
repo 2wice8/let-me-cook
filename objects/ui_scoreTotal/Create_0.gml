@@ -1,0 +1,2 @@
+scoreTotal = global.Total
+

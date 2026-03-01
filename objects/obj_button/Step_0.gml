@@ -33,7 +33,7 @@ if (new_bread == 1){
 }
 
 
-/*
+
 show_debug_message("new bread")
 show_debug_message(new_bread)
 show_debug_message("speed")

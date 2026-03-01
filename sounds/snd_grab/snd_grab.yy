@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.45800453,
+  "duration":0.4270295,
   "exportDir":"",
   "name":"snd_grab",
   "parent":{
@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_grab.wav",
-  "volume":0.44,
+  "volume":1.0,
 }

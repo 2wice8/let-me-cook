@@ -1,0 +1,6 @@
+draw_self()
+layer_text_create("Instances",obj_tutorial.x-115,y-100,fnt_total,"Create 3 Sammiches")
+layer_text_create("Instances",obj_tutorial.x-125,y-50,fnt_total,"DROP ANY AND LOSE")
+layer_text_create("Instances",obj_tutorial.x-115,y+10,fnt_total,"Egg = 100")
+layer_text_create("Instances",obj_tutorial.x-115,y+40,fnt_total,"Pickle = 100")
+layer_text_create("Instances",obj_tutorial.x-115,y+70,fnt_total,"Glob = 300")

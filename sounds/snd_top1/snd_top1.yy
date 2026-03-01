@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.4397279,
+  "duration":0.6588662,
   "exportDir":"",
   "name":"snd_top1",
   "parent":{
@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_top1.wav",
-  "volume":0.68,
+  "volume":1.0,
 }

@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.14512472,
+  "duration":0.5777551,
   "exportDir":"",
   "name":"snd_land3",
   "parent":{

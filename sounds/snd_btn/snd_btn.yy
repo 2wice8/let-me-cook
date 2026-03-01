@@ -10,7 +10,7 @@
   "compression":1,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":0.70800453,
+  "duration":0.20238096,
   "exportDir":"",
   "name":"snd_btn",
   "parent":{
@@ -22,5 +22,5 @@
   "resourceVersion":"2.0",
   "sampleRate":44100,
   "soundFile":"snd_btn.wav",
-  "volume":0.62,
+  "volume":1.0,
 }
